@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bildverarbeitung</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px; color: #222; }
+    section { border: 1px solid #ccc; border-radius: 6px; padding: 16px; margin-bottom: 16px; }
+    input, button { font-size: 1rem; margin: 4px 0; padding: 6px; }
+    img { max-width: 100%; margin-top: 8px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <h1>Automatische Bildverarbeitung</h1>
+
+  <section id="login">
+    <h2>Anmelden</h2>
+    <input id="username" placeholder="Benutzername"><br>
+    <input id="password" type="password" placeholder="Passwort"><br>
+    <button id="loginButton">Anmelden</button>
+  </section>
+
+  <section id="upload" class="hidden">
+    <h2>Bild hochladen</h2>
+    <input id="file" type="file" accept="image/jpeg,image/png"><br>
+    <button id="uploadButton">Hochladen</button>
+  </section>
+
+  <section id="result" class="hidden">
+    <h2>Status: <span id="status"></span></h2>
+    <div id="downloads"></div>
+  </section>
+
+  <p id="message"></p>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
